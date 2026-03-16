@@ -1,7 +1,7 @@
 <!-- BANNER -->
 <div align="center">
 
-![banner](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=100&lines=Andrehi+Sashil+Sandoval+Rivera;Software+Engineering+%40+UABC;IoT+%7C+Algorithms+%7C+Machine+Learning)
+![banner](https://readme-typing-svg.demolab.com?font=Libre+Baskerville&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=100&lines=Andrehi+Sashil+Sandoval+Rivera;Software+Engineering+UABC;IoT+%7C+Algorithms+%7C+Machine+Learning)
 
 </div>
 
