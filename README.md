@@ -1,7 +1,7 @@
 <!-- BANNER -->
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0D1117,1a1a2e,16213e,0f3460&height=200&section=header&text=Andrehi%20Sashil%20Sandoval%20Rivera&fontSize=36&fontColor=58a6ff&fontAlignY=45&desc=Software%20Engineering%20%26%20Emerging%20Technologies&descColor=8b949e&descAlignY=68)
+![banner](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=100&lines=Andrehi+Sashil+Sandoval+Rivera;Software+Engineering+%40+UABC;IoT+%7C+Algorithms+%7C+Machine+Learning)
 
 </div>
 
